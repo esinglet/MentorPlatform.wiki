@@ -1,15 +1,6 @@
-Pages:
-
-Login page
-Calendar. Schedule meetings here and view meetings/events that have occurred since the last login.
-organization management. Adding/removing people
-----------------------
-Mentor Survey
-Mentee Survey
-Email Mock-up
-
-use cases:
-1. A new organization wants to join. They create an administrator login. The login should rely on email/password.
+#use cases:
+#Phase 1
+1. A new organization wants to join. They create an administrator login. The login should rely on email/password. This login creates a token to validate all future api actions. 
 
 2. They then want to add a mentor and mentee. they navigate to the add person page, enter name and email for the person they want to add and click add. These are created as individual people-- they will not yet be marked as a mentor/mentee.
 
@@ -19,17 +10,14 @@ use cases:
 
 4. The administrator wants to schedule a meeting between 2 or more people. These people are marked as mentors/mentees for the purpose of the meeting (they must be either a mentor and mentee in the same meeting, and not both). The date and time of the meeting is specified. (see use case 4.1). 
 
-5. After completed meetings, individuals involved receive an email containing a link to a survey, upon completion the results are stored in a blob in the database. The survey should contain "did you meet", what did you discusss?, how long was the meeting. All fields should be required. The survey is specific to mentor or mentee. 
+5. After completed meetings, individuals involved receive an email containing a link to a survey, upon completion the results are stored in a blob in the database. The survey should contain "did you meet", what did you discuss?, how long was the meeting. All fields should be required. The survey is specific to mentor or mentee. 
 
 6. The administrator can view a list of completed meetings. these are arranged in descending date, they can be clicked to display an injected view listing the individuals and indicating survey completion. The completed surveys are linked from here for the administrator to access. The status of survey completion is indicated somehow at-a-glance to indicate "all completed", newly completed (since last login), "none completed", "at least 1 completed but not all". 
-
-
-
 
 #Phase 2
 3.1 we can indicate relationships which are not active: stagnating. There can be reminders when existing relationships are not active and options to postpone and configure these reminders to schedule planned breaks in a relationship
 
-4.1 we should be able to schedule recurring meetings such that they are created in a specified period. Check how google calendars does this.  
+4.1 we should be able to schedule recurring meetings such that they are created in a specified period. Check how Google calendars does this.  
 
 4.2 schedule bulk meetings by selecting multiple dates (on a calendar, not necessarily THE calendar) while selecting a group of people.
 
@@ -43,7 +31,16 @@ use cases:
 
 7. payment collection
 
+#Pages: 
+##(subject to heavy, heavy revision)##
 
+Login page
+Calendar. Schedule meetings here and view meetings/events that have occurred since the last login.
+organization management. Adding/removing people
+----------------------
+Mentor Survey
+Mentee Survey
+Email Mock-up
 
 
 
