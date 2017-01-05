@@ -8,19 +8,21 @@ Mentor Survey
 Mentee Survey
 Email Mock-up
 
-User Stories:
+use cases:
 1. A new organization wants to join. They create an administrator login. The login should rely on email/password.
-
 
 2. They then want to add a mentor and mentee. they navigate to the add person page, enter name and email for the person they want to add and click add. These are created as individual people-- they will not yet be marked as a mentor/mentee.
 
+2.1 There should be an option to disable individuals, which requires that the individuals have no future meetings. There is some kind of warning to prevent users with meeting from being disabled. Disabled individuals do not appear in scheduling search bars. They are listed in the user list so they can be re-enabled. 
+
 3. The administrator wants to create a relationship between previously entered people. This is accomplished separately from scheduling meetings. (Separate story: see 3.1)
 
-4. The administrator wants to schedule a meeting between 2 or more people. These people are marked as mentors/mentees for the purpose of the meeting (they may be both a mentor and mentee in the same meeting, but they must be at least one of the roles). The date and time of the meeting is specified. (see use case 4.1)
+4. The administrator wants to schedule a meeting between 2 or more people. These people are marked as mentors/mentees for the purpose of the meeting (they must be either a mentor and mentee in the same meeting, and not both). The date and time of the meeting is specified. (see use case 4.1). 
 
-5. The administrator wants to remove people from the organization. On the same screen where people are entered, there is the option to select individuals to remove. removed individuals 
+5. After completed meetings, individuals involved receive an email containing a link to a survey, upon completion the results are stored in a blob in the database. The survey should contain "did you meet", what did you discusss?, how long was the meeting. All fields should be required. The survey is specific to mentor or mentee. 
 
 6. The administrator can view a list of completed meetings. these are arranged in descending date, they can be clicked to display an injected view listing the individuals and indicating survey completion. The completed surveys are linked from here for the administrator to access. The status of survey completion is indicated somehow at-a-glance to indicate "all completed", newly completed (since last login), "none completed", "at least 1 completed but not all". 
+
 
 
 
@@ -29,7 +31,19 @@ User Stories:
 
 4.1 we should be able to schedule recurring meetings such that they are created in a specified period. Check how google calendars does this.  
 
-4.2 schedule bulk meetings by selecting multiple dates while selecting a group of people.
+4.2 schedule bulk meetings by selecting multiple dates (on a calendar, not necessarily THE calendar) while selecting a group of people.
+
+4.3 display a calendar displaying a past and future meetings
+
+2.2 The administrator wants to remove people from the organization. On the same screen where people are entered, there is the option to select individuals to remove. removed individuals should still be named in past meetings and their surveys are still accessible. The user no longer appears on any other list. 
+
+5.1 customizable surveys
+
+6.1 The calendar can be used to obtain completed surveys by clicking on past meetings and seeing a list of names from the meeting and indication of survey completion. There is a link to the completed surveys (requires 4.3)
+
+7. payment collection
+
+
 
 
 
