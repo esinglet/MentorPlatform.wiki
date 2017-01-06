@@ -5,7 +5,7 @@
 
 2. They then want to add a mentor and mentee. they navigate to the add person page, enter name and email for the person they want to add and click add. These are created as individual people-- they will not yet be marked as a mentor/mentee.
 
-2.1 There should be an option to disable individuals, which requires that the individuals have no future meetings. There is some kind of warning to prevent users with meeting from being disabled. Disabled individuals do not appear in scheduling search bars. They are listed in the user list so they can be re-enabled. 
+    2.1 There should be an option to disable individuals, which requires that the individuals have no future meetings. There is some kind of warning to prevent users with meeting from being disabled. Disabled individuals do not appear in scheduling search bars. They are listed in the user list so they can be re-enabled. 
 
 3. The administrator wants to create a relationship between previously entered people. This is accomplished separately from scheduling meetings. (Separate story: see 3.1)
 
@@ -14,6 +14,9 @@
 5. After completed meetings, individuals involved receive an email containing a link to a survey, upon completion the results are stored in a blob in the database. The survey should contain "did you meet", what did you discuss?, how long was the meeting. All fields should be required. The survey is specific to mentor or mentee. 
 
 6. The administrator can view a list of completed meetings. these are arranged in descending date, they can be clicked to display an injected view listing the individuals and indicating survey completion. The completed surveys are linked from here for the administrator to access. The status of survey completion is indicated somehow at-a-glance to indicate "all completed", newly completed (since last login), "none completed", "at least 1 completed but not all". 
+
+2.1 There should be an option to disable individuals, which requires that the individuals have no future meetings. There is some kind of warning to prevent users with meeting from being disabled. Disabled individuals do not appear in scheduling search bars. They are listed in the user list so they can be re-enabled. 
+
 
 #Phase 2
 3.1 we can indicate relationships which are not active: stagnating. There can be reminders when existing relationships are not active and options to postpone and configure these reminders to schedule planned breaks in a relationship
