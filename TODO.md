@@ -1,5 +1,6 @@
 #use cases:
 #Phase 1
+<nowiki>
 1. A new organization wants to join. They create an administrator login. The login should rely on email/password. This login creates a token to validate all future api actions. 
 
 2. They then want to add a mentor and mentee. they navigate to the add person page, enter name and email for the person they want to add and click add. These are created as individual people-- they will not yet be marked as a mentor/mentee.
@@ -30,7 +31,7 @@
 6.1 The calendar can be used to obtain completed surveys by clicking on past meetings and seeing a list of names from the meeting and indication of survey completion. There is a link to the completed surveys (requires 4.3)
 
 7. payment collection
-
+</nowiki>
 #Pages: 
 ##(subject to heavy, heavy revision)##
 
@@ -41,6 +42,8 @@ organization management. Adding/removing people
 Mentor Survey
 Mentee Survey
 Email Mock-up
+
+#API Calls
 
 
 
