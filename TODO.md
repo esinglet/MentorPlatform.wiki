@@ -48,33 +48,33 @@ Email Mock-up
 
 #API Calls
 (use case 1)
-*Create organization
-*_Delete organization_
-*Update organization (password, email)
-*Get organization
+* Create organization
+* _Delete organization_
+* Update organization (password, email)
+* Get organization
 
 (use case 2)
-*Create person
-*Delete person
-*Update person 
-*Get person
+* Create person
+* Delete person
+* Update person 
+* Get person
 
 (use case 3)
-*Create relationship
-*Delete relationship
-*Get relationship
+* Create relationship
+* Delete relationship
+* Get relationship
 
 (use case 4)
-*Get all people in organization
-*Create meeting
-*Delete meeting
-*_Update meeting_
+* Get all people in organization
+* Create meeting
+* Delete meeting
+* _Update meeting_
 
 (use case 5)
-*Get completed survey (behind authentication)
-*Get survey to fill out (using token in emailed link)
-*Create survey (save data from completed survey, associate it with users related to token generated and provided to link in email) 
+* Get completed survey (behind authentication)
+* Get survey to fill out (using token in emailed link)
+* Create survey (save data from completed survey, associate it with users related to token generated and provided to link in email) 
 (flag in meetings table that survey has been completed or sent out)
 
 (use case 6)
-*Get all meetings for organization
+* Get all meetings for organization
