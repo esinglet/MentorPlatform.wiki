@@ -14,3 +14,5 @@ per mentor per month is the billing. Mentors are marked as active/inactive
 mentors cannot also be mentees. 
 
 admin sees a list of meetings which have been entered. They can archive those meetings so they only appear in another screen off the dashboard. 
+
+the admin should see people who have been sent emails as "pending" somehow.
