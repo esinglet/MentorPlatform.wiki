@@ -19,6 +19,8 @@ the admin should see people who have been sent emails as "pending" somehow.
 
 when the administrator creates a relationship they enter a start date. A meeting starting on Jan 13 meeting monthly is overdue on Feb 13, meeting every two weeks is overdue on Jan 27 and Feb 13, and a meeting meeting weekly is overdue on 20, 27, Feb 4 (7 days from Jan 27), and on Feb 13. Jan 29 reminder a month later is sent on Feb 28, and later on march 29. 
 
+a meeting on the same day with the same person is by definition the same meeting.
+
 
 
 
